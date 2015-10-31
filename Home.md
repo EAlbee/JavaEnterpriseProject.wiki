@@ -1,12 +1,12 @@
-Welcome to the JavaEnterpriseProject wiki!
-*    week 4 09/28
+#Welcome to the JavaEnterpriseProject wiki!
+## week 4 09/28
 *    10/3 - starting project...
-*    week 5 10/05
+## week 5 10/05
 *    psyching-myself-up
-*week 6 10/12
+## week 6 10/12
 *    psyching-myself-up
-*week 7 10/19
+## week 7 10/19
 *    psyching-myself-up
-*week 8 10/26
+## week 8 10/26
 *    Using last semester project to start creating some Java Classes.  Not sure if this is the best way to *start. Starting with the search aspect of the project.  
     
