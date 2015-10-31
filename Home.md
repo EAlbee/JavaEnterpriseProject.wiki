@@ -1,7 +1,7 @@
 Welcome to the JavaEnterpriseProject wiki!
-*week 4 09/28
+*    week 4 09/28
 *    10/3 - starting project...
-*week 5 10/05
+*    week 5 10/05
 *    psyching-myself-up
 *week 6 10/12
 *    psyching-myself-up
