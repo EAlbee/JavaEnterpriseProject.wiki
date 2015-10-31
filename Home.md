@@ -8,5 +8,5 @@
 ## week 7 10/19
     psyching-myself-up
 ## week 8 10/26
->    Using last semester project to start creating some Java Classes.  Not sure if this is the best way to start. Starting with the search aspects of the project.  Have Authentication working using Sample database. Copied src packaging from previous project; probably don't need all that depth.  Should move previous project docs to this repository. 
+>    20151031 Using last semester project to start creating some Java Classes.  Not sure if this is the best way to start. Starting with the search aspects of the project.  Have Authentication working using Sample database. Copied src packaging from previous project; probably don't need all that depth.  Should move previous project docs to this repository. 
     
