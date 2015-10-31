@@ -8,5 +8,5 @@
 ## week 7 10/19
     psyching-myself-up
 ## week 8 10/26
-    Using last semester project to start creating some Java Classes.  Not sure if this is the best way to start. Starting with the search aspect of the project.  
+>    Using last semester project to start creating some Java Classes.  Not sure if this is the best way to >start. Starting with the search aspect of the project.  
     
