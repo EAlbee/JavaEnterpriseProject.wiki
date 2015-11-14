@@ -14,4 +14,8 @@
 
 ## week 9 11/2
 >    20151107 - Created Hibernate Dao and connected to temp table with a few records.  Needed to figure out which types the Hibernate cfg file would take compared to database types.  And compared to parameters in a test driver class.
+
+## week 10 11/9
+>    20151112 - Trying to get basic info to return
+>    20151113 - Troubleshooting why I'm not getting any data back.  Reworked the dao.  In debug I can see Hibernate is giving me values back with hql.  Finally found the jsp was getting an error because it didn't have JSTL jar.  Added the jar and noticed 'getID' should be 'getId' (lower d)!  I am now getting results on jsp.
     
