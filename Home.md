@@ -13,7 +13,7 @@
 >    20151101 - Augmented my table layout on paper.
 
 ## week 9 11/2
->    20151107 - Created Hibernate Dao and connected to temp table with a few records.  Needed to figure out which types the Hibernate cfg file would take compared to database types.  And compared to parameters in a test driver class.
+>    20151107 - Created Hibernate Dao and connected to temp table with a few records.  Needed to figure out which types(dates..etc.) the Hibernate cfg file would take compared to database types.  And compared to parameters in a test driver class.
 
 ## week 10 11/9
 >    20151112 - Trying to get basic info to return
