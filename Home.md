@@ -17,5 +17,6 @@
 
 ## week 10 11/9
 >    20151112 - Trying to get basic info to return
+
 >    20151113 - Troubleshooting why I'm not getting any data back.  Reworked the dao.  In debug I can see Hibernate is giving me values back with hql.  Finally found the jsp was getting an error because it didn't have JSTL jar.  Added the jar and noticed 'getID' should be 'getId' (lower d)!  I am now getting results on jsp.
     
