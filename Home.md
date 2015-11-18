@@ -23,5 +23,5 @@
 ## week 11 11/16
 >    20151117 - Added log4j and watched the videos on log4j and junit which were good for remembering...Had issues testing on my home mac.  Also had issues with Hibernate jar files and mySql jars missing from locations in intelliJ.
 
->    20151118 - synced up my home mac and school windows VM to have same jar locations and mySql table setups.  
+>    20151118 - synced up my home mac and school windows VM to have same jar locations and mySql table setups/data.  
     
