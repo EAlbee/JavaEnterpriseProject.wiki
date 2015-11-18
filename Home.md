@@ -19,4 +19,9 @@
 >    20151112 - Trying to get basic info to return
 
 >    20151113 - Troubleshooting why I'm not getting any data back.  Reworked the dao.  In debug I can see Hibernate is giving me values back with hql.  Finally found the jsp was getting an error because it didn't have JSTL jar.  I should make this a custom tag later.  Added the jar and noticed 'getID' should be 'getId' (lower d)!  I am now getting results on jsp. whew.
+
+## week 11 11/16
+>    20151117 - Added log4j and watched the videos on log4j and junit which were good for remembering...Had issues testing on my home mac.  Also had issues with Hibernate jar files and mySql jars missing from locations in intelliJ.
+
+>    20151118 - synced up my home mac and school windows VM to have same jar locations and mySql table setups.  
     
