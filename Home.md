@@ -23,7 +23,7 @@
 ## week 11 11/16
 >    20151117 - Added log4j and watched the videos on log4j and junit which were good for remembering...Had issues testing on my home mac.  Also had issues with Hibernate jar files and mySql jars missing from locations in intelliJ.
 
->    20151118 - synced up my home mac and school windows VM to have same jar locations and mySql table setups/data.  Tried using Hibernate hql but gave up.  Using the Criteria option with Hibernate.  Having trouble with the what junit tests to develop.
+>    20151118 - synced up my home mac and school windows VM to have same jar locations and mySql table setups/data.  Tried using Hibernate hql but gave up.  Leaving code commented out in dao 'searchRestaurantName'.  Using the Criteria option with Hibernate instead.  Having trouble with the what junit tests to develop.  took 1/2 day off from work, 7 hours in the lab!
 
 >    20151122 - Filling out the dao for different different db commands.
 
