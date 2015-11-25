@@ -31,5 +31,6 @@
 >    20151124 - Added an 'add' servlet and created jsp to display/search/add.  Had some trouble adding a double amount.  The solution for db = decimal(4,2); hibernate and bean are double; jsp = text.  
 Created a junit test to find record in db with 'foodItem' = 'steak'.  
 Walked through project with Paula.
+Was having trouble with the double truncating trailing 0 on the currency. spent a couple hours trying to resolve with <fmt>; no luck.
 
     
