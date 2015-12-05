@@ -33,4 +33,11 @@ Created a junit test to find record in db with 'foodItem' = 'steak'.
 Walked through project with Paula.
 Was having trouble with the double truncating trailing 0 on the currency. spent a couple hours trying to resolve with <fmt>; no luck.
 
+## week 13 11/30
+>    20151202 - Adding bootstrap to project.  
+
+>    20151204 - Trying to get bootstrap and jquery to add calendar datepicker. Very troublesome
+
+>    20151205 - got the datepicker to add a date to the database.  Then display wasn't working.  Very difficult.  The date had to be changed to calendar object.  The setter for date needed code added to convert jsp's string date.  the return was difficult also.  Used calendar as return and got a very long gregorian data dump.  expression language value to clean up was <td>${restaurant.getVisitDate().time}</td>
+
     
