@@ -40,4 +40,13 @@ Was having trouble with the double truncating trailing 0 on the currency. spent 
 
 >    20151205 - got the datepicker to add a date to the database.  Then display wasn't working.  Very difficult.  The date had to be changed to calendar object.  The setter for date needed code added to convert jsp's string date.  the return was difficult also.  Used calendar as return and got a very long gregorian data dump.  expression language value to clean up was <td>${restaurant.getVisitDate().time}</td>
 
-    
+## week 14 12/07
+>    20151210 - Add formatting to datepicker
+
+>    20151211 - research Yelp Api
+
+>    20151212 - add Yelp and got JSON return
+
+>    20151213 - continue with Yelp.  Separated functions into separate JSPs for a cleaner look.
+
+>    20151214 - add Yelp libraries to project, I think.
