@@ -50,3 +50,5 @@ Was having trouble with the double truncating trailing 0 on the currency. spent 
 >    20151213 - continue with Yelp.  Separated functions into separate JSPs for a cleaner look.
 
 >    20151214 - add Yelp libraries to project, I think.
+
+>    20151221 - add Total of costs.  Right justify amounts and format with 2 decimal places. "0.00"
